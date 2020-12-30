@@ -12,4 +12,4 @@ En el siguiente enlace de github https://github.com/vicmascarell/PRA2_TYC_breast
 
 **Para una mejor visualización se recomienda la lectura del informe en formato html.**
 
-**AUTOR: **Victor Mascarell Ascó
+**AUTOR:** Victor Mascarell Ascó
